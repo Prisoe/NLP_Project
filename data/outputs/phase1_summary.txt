@@ -1,0 +1,11 @@
+PHASE 1 SUMMARY (70_15_15 + Balanced TRAIN + Objective Search)
+Raw rows: 2277
+Preprocessed rows: 2207
+Sample size: 1000
+Train/Val/Test sizes: 700/150/150
+Balanced train size: 600 (target_per_class=200)
+
+Saved:
+  data/outputs/tuned_thresholds_by_objective.csv
+  data/outputs/objective_comparison_test.csv
+  data/outputs/metrics_comparison.csv (macro_f1 baseline)
