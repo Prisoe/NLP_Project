@@ -1,0 +1,1 @@
+{'rmse': 0.8963, 'n_predictions': 449, 'n_components_used': 20, 'n_users': 47, 'n_items': 37}

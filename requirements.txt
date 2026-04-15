@@ -6,3 +6,6 @@ tqdm>=4.66
 vaderSentiment>=3.3.2
 textblob>=0.17.1
 nltk>=3.8.1
+
+joblib~=1.5.2
+scipy~=1.16.2

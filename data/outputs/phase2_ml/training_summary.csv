@@ -1,0 +1,5 @@
+model,C,val_macro_f1,alpha,hidden_layer_sizes
+logistic_regression,5.0,0.8879,,
+svm,1.0,0.8879,,
+naive_bayes,,0.9945,0.01,
+mlp,,0.8879,,"(128, 64)"

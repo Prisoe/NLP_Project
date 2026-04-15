@@ -1,0 +1,4 @@
+class,precision,recall,f1,support
+negative,1.0,0.6,0.75,5
+neutral,1.0,1.0,1.0,114
+positive,0.9959,1.0,0.9979,481
